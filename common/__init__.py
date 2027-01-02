@@ -1,0 +1,1 @@
+"""Shared configuration and binary protocol package for Depot and Terminal."""
