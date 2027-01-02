@@ -1,0 +1,1 @@
+"""Depot server package: Overseer client, networking core, and dashboard UI."""
